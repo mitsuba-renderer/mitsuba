@@ -118,7 +118,7 @@ public:
 
         if (m_bsdfs.size() != m_weights.size())
             Log(EError, "BSDF count mismatch: " SIZE_T_FMT " bsdfs, but specified " SIZE_T_FMT " weights",
-                m_bsdfs.size(), m_bsdfs.size());
+                m_bsdfs.size(), m_weights.size());
 
         Float totalWeight = 0;
         for (size_t i=0; i<m_weights.size(); ++i)
